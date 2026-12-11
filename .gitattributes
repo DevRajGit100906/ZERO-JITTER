@@ -1,0 +1,2 @@
+# Windows checkouts must not turn these into CRLF: make, sh and the assembler would break.
+* text=auto eol=lf
