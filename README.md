@@ -70,6 +70,7 @@ The full list is at the top of [kernel/main.c](kernel/main.c).
 | `bench/linux/` | The Linux build, its tests, and the script for the Linux half of the comparison |
 | `tools/` | Disk images, the test runner, the crash tester, the tables and the plot |
 
+- [docs/REPORT.md](docs/REPORT.md): the report — the question, what was built, what the numbers show and what they do not
 - [docs/DESIGN.md](docs/DESIGN.md): memory map, trap path, locking, the tickless protocol, the log format
 - [docs/STATUS.md](docs/STATUS.md): all 115 steps of the plan, what does each, and how it was checked
 - [docs/BOARD.md](docs/BOARD.md): what to do when the board arrives
